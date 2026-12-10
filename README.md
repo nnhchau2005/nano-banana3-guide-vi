@@ -1,4 +1,4 @@
-# Cẩm Nang Toàn Tập Nano Banana 3 — Bản Tiếng Việt Tương Tác
+# Cẩm Nang Toàn Tập Nano Banana 3 — (Bản Tiếng Việt)
 
 > Bản chuyển thể website tương tác tiếng Việt đầy đủ từ tài liệu gốc **The Ultimate Nano Banana 3 Guide** của tác giả **Tianyu Xu** ([tianyuxu.com](https://tianyuxu.com) · [LinkedIn](https://linkedin.com/in/tianyuxu)).
 
