@@ -2,10 +2,12 @@
 
 > Bản chuyển thể website tương tác tiếng Việt đầy đủ từ tài liệu gốc **The Ultimate Nano Banana 3 Guide** của tác giả **Tianyu Xu** ([tianyuxu.com](https://tianyuxu.com) · [LinkedIn](https://linkedin.com/in/tianyuxu)).
 
-[https://img.shields.io/badge/Trang-75%20trang-F5A623?style=flat-square]
-[https://img.shields.io/badge/Hình%20ảnh-478%20ảnh%20gốc-181B21?style=flat-square]
-[https://img.shields.io/badge/Chạy-100%25%20Offline-22C55E?style=flat-square]
-[https://img.shields.io/badge/Ngôn%20ngữ-Song%20ngữ%20EN%20%2B%20VI-3B82F6?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/Trang-75%20trang-F5A623?style=flat-square" alt="Số trang" />
+  <img src="https://img.shields.io/badge/Hình%20ảnh-478%20ảnh%20gốc-181B21?style=flat-square" alt="Hình ảnh" />
+  <img src="https://img.shields.io/badge/Chạy-100%25%20Offline-22C55E?style=flat-square" alt="Chế độ" />
+  <img src="https://img.shields.io/badge/Ngôn%20ngữ-Song%20ngữ%20EN%20%2B%20VI-3B82F6?style=flat-square" alt="Ngôn ngữ" />
+</p>
 
 ---
 
